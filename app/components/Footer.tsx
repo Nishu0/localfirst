@@ -25,14 +25,14 @@ export default function Footer() {
 
         <div className="mt-16 border-t border-orange/15 pt-10">
           <p className="text-sand-dim">
-            Interested in sponsoring or helping? Reach out to Satyam{" "}
+            Interested in sponsoring or helping? Reach out to Nishu{" "}
             <a
-              href="https://x.com/_sk1122"
+              href="https://x.com/itsnishu"
               target="_blank"
               rel="noopener noreferrer"
               className="text-orange-soft underline decoration-orange/40 underline-offset-4 transition hover:text-sand"
             >
-              @_sk1122
+              @itsnishu
             </a>
           </p>
         </div>
